@@ -1,0 +1,7 @@
+New Line.3238317 phases=3 bus1=79913246.1.2.3.0 bus2=78014484.1.2.3.0 length=34.31 units=m linecode=5682EBF9
+New Line.3238318 phases=3 bus1=78014484.1.2.3.0 bus2=78014468.1.2.3.0 length=51.1199999999999 units=m linecode=5682EBF9
+New Line.3238321 phases=3 bus1=78014468.1.2.3.0 bus2=79909478.1.2.3.0 length=28.2199999999999 units=m linecode=5682EBF9
+New Line.3238324 phases=3 bus1=78014468.1.2.3.0 bus2=79909483.1.2.3.0 length=36.31 units=m linecode=5682EBF9
+New Line.3266394 phases=3 bus1=35801139.1.2.3.0 bus2=79913246.1.2.3.0 length=48.75 units=m linecode=11D6BD6B
+New Line.3508932 phases=3 bus1=35801139.1.2.3.0 bus2=35801138.1.2.3.0 length=37.6499999999999 units=m linecode=11D6BD6B
+New Line.176646 phases=3 bus1=35801138.1.2.3.0 bus2=35801137.1.2.3.0 length=38.1599999999999 units=m linecode=11D6BD6B

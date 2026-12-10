@@ -1,0 +1,5 @@
+solution,buses,I_max_A,soc_min_06h,feasible
+DE best objective,63,291.5,0.8989,False
+DE best minus buses below 90 % SoC,62,288.6,0.9008,True
+"best feasible individual, final population",60,,,True
+uniform minimum power (notebook 01),96,289.9,0.9,True

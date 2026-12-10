@@ -1,0 +1,7 @@
+numpy
+scipy>=1.15        # differential_evolution(rng=...), milp (HiGHS)
+pandas
+matplotlib
+opendssdirect.py   # OpenDSS engine (DSS C-API), runs on Windows, Linux and macOS
+pymoo              # GA and PSO (notebook 04)
+jupyter

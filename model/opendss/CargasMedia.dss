@@ -1,0 +1,2 @@
+New load.carga3069 phases=3.0 model=1 bus=89674193.1.2.3 kv=13.8 kw=0.01987847222222223 pf=0.92 conn=wye daily=MT-Tipo8
+New load.carga7842 phases=3.0 model=1 bus=80936040.1.2.3 kv=13.8 kw=6.12864583333332 pf=0.92 conn=wye daily=MT-Tipo1
