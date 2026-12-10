@@ -1,0 +1,8 @@
+method,runs,feasible_in_OpenDSS,buses_mean,buses_sd,best,worst,gap_to_optimum_pct,mean_time_s
+MILP (HiGHS),1,1,106.0,0.0,106,106,0.0,0.24
+Least laxity first (LLF),1,1,102.0,0.0,102,102,3.8,0.22
+Constant minimum power,1,1,86.0,0.0,86,86,18.9,0.0
+Genetic algorithm (GA),20,20,82.2,1.6,84,79,22.5,30.1
+Particle swarm (PSO),20,20,74.4,2.6,79,70,29.8,121.4
+Differential Evolution (DE),20,16,59.6,1.7,63,57,43.8,19.6
+Uncoordinated,1,1,48.0,0.0,48,48,54.7,0.0

@@ -1,0 +1,4 @@
+New load.carga87149 phases=1.0 model=1 bus=81453046.2.0 kv=0.22 kw=0.0371527777777779 pf=1 conn=wye daily=RES-Tipo1
+New load.carga174830 phases=2.0 model=1 bus=88574198.1.2.0 kv=0.22 kw=0.4626736111111111 pf=1 conn=wye daily=RES-Tipo2
+New load.carga1243062 phases=2.0 model=1 bus=88574196.1.2.0 kv=0.22 kw=0.21519097222222225 pf=1 conn=wye daily=RES-Tipo9
+New load.carga1513637 phases=2.0 model=1 bus=88574200.1.2.0 kv=0.22 kw=0.2121527777777778 pf=1 conn=wye daily=RES-Tipo3

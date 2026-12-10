@@ -1,0 +1,5 @@
+strategy,buses_served,of_candidates,I_max_A,trafo_max_pct,V_lv380_min_pu,V_mv_min_pu,soc_min_departure,feasible_opendss,time_s
+Uncoordinated (160 kW on arrival),48,120,290.0,94.5,0.9759,0.9989,0.9,True,0.01
+Constant minimum power per bus,86,120,287.5,79.9,0.9791,0.9991,0.9,True,0.0
+Least laxity first (LLF),102,120,290.3,97.7,0.9742,0.9988,0.9,True,0.23
+MILP (HiGHS),106,120,290.9,97.7,0.974,0.9987,0.9,True,0.17

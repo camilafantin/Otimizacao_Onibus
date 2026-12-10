@@ -1,0 +1,48 @@
+New XYCurve.MyPvsT npts=4 xarray=[0 25 75 100] yarray=[1.2 1.0 0.8 0.6]
+New XYCurve.MyEff npts=4 xarray=[.1 .2 .4 1.0] yarray=[.86 .9 .93 .98]
+New Loadshape.MyIrrad npts=96 minterval=15 mult=[0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.1	.1	.1	.1	.2	.2	.2	.2	.3	.3	.3	.3	.5	.5	.5	.5	.8	.8	.8	.8	.9	.9	.9	.9	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	.99	.99	.99	.99	.9	.9	.9	.9	.7	.7	.7	.7	.4	.4	.4	.4	.1	.1	.1	.1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0]
+New Tshape.MyTemp npts=96 minterval=15 temp=[25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	35	35	35	35	40	40	40	40	45	45	45	45	50	50	50	50	60	60	60	60	60	60	60	60	55	55	55	55	40	40	40	40	35	35	35	35	30	30	30	30	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25	25]
+
+New PVSystem.SolarWEG1 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG2 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG3 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG4 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG5 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG6 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG7 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG8 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG9 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG10 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+
+New PVSystem.SolarWEG11 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG12 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG13 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG14 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG15 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG16 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG17 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG18 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG19 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG20 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+
+New PVSystem.SolarWEG21 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG22 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG23 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG24 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG25 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG26 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG27 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG28 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG29 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG30 bus1=77017523.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+
+New PVSystem.SolarWEG31 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG32 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG33 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG34 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG35 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG36 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG37 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG38 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG39 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp
+New PVSystem.SolarWEG40 bus1=770175232.1.2.3.0 kv=0.38 kVA=100 irrad=.98 Pmpp=100 temperature=40 pf=1 %cutin=0.1 %cutout=0.1 effcurve=Myeff P-TCurve=MyPvsT Daily=MyIrrad TDaily=MyTemp

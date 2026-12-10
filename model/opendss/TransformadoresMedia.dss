@@ -1,0 +1,28 @@
+New transformer.63547170 xhl=3.275 windings=2 %loadloss=1.5566666666666666 %noloadloss=0.32333333333333336
+~ wdg=1 bus=89674193.1.2.3 kv=13.8 kva=150.0 conn=delta %r=1.233 tap=1
+~ wdg=2 bus=89674195.1.2.3.0 kv=0.22 kva=150.0 conn=wye %r=1.233 tap=1
+
+New transformer.3508941 xhl=3.532 windings=2 %loadloss=2.388888888888889 %noloadloss=0.5111111111111111
+~ wdg=1 bus=80531690T.1.2.3 kv=13.8 kva=45.0 conn=delta %r=1.878 tap=1
+~ wdg=2 bus=35801139.1.2.3.0 kv=0.22 kva=45.0 conn=wye %r=1.878 tap=1
+
+New transformer.3415025 xhl=3.236 windings=2 %loadloss=1.6800000000000002 %noloadloss=0.3466666666666667
+~ wdg=1 bus=80936040.1.2.3 kv=13.8 kva=112.5 conn=delta %r=1.33 tap=1
+~ wdg=2 bus=80936043.1.2.3.0 kv=0.22 kva=112.5 conn=wye %r=1.33 tap=1
+
+New transformer.Tr_On_2937971_1 xhl=3.275 windings=2 %loadloss=1.5566666666666666 %noloadloss=0.32333333333333336
+~ wdg=1 bus=77017530T.1.2.3 kv=13.8 kva=2000.0 conn=delta %r=1.233 tap=1
+~ wdg=2 bus=77017523.1.2.3.0 kv=0.38 kva=2000.0 conn=wye %r=1.233 tap=1
+
+New transformer.Tr_On_2937971_2 xhl=3.275 windings=2 %loadloss=1.5566666666666666 %noloadloss=0.32333333333333336
+~ wdg=1 bus=77017530T.1.2.3 kv=13.8 kva=2000.0 conn=delta %r=1.233 tap=1
+~ wdg=2 bus=770175232.1.2.3.0 kv=0.38 kva=2000.0 conn=wye %r=1.233 tap=1
+
+New transformer.Tr_On_2937971_3 xhl=3.275 windings=2 %loadloss=1.5566666666666666 %noloadloss=0.32333333333333336
+~ wdg=1 bus=77017530T.1.2.3 kv=13.8 kva=2000.0 conn=delta %r=1.233 tap=1
+~ wdg=2 bus=770175233.1.2.3.0 kv=0.38 kva=2000.0 conn=wye %r=1.233 tap=1
+
+New transformer.Tr_On_2937971_4 xhl=3.275 windings=2 %loadloss=1.5566666666666666 %noloadloss=0.32333333333333336
+~ wdg=1 bus=77017530T.1.2.3 kv=13.8 kva=2000.0 conn=delta %r=1.233 tap=1
+~ wdg=2 bus=770175234.1.2.3.0 kv=0.38 kva=2000.0 conn=wye %r=1.233 tap=1
+

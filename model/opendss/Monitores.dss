@@ -1,0 +1,42 @@
+New monitor.Alimentador_POT element=line.2920680 terminal=1 mode=1 ppolar=no
+New monitor.Alimentador_VOLT element=line.2920680 terminal=1 mode=0
+
+New energymeter.Alimentador line.2920680
+
+New monitor.MT_3069_POT element=load.carga3069 terminal=1 mode=1 ppolar=no
+New monitor.MT_3069_VOLT element=load.carga3069 terminal=1 mode=0
+
+New monitor.MT_7842_POT element=load.carga7842 terminal=1 mode=1 ppolar=no
+New monitor.MT_7842_VOLT element=load.carga7842 terminal=1 mode=0
+
+New monitor.BT_87149_POT element=load.carga87149 terminal=1 mode=1 ppolar=no
+New monitor.BT_87149_VOLT element=load.carga87149 terminal=1 mode=0
+
+New monitor.BT_174830_POT element=load.carga174830 terminal=1 mode=1 ppolar=no
+New monitor.BT_174830_VOLT element=load.carga174830 terminal=1 mode=0
+
+New monitor.BT_1243062_POT element=load.carga1243062 terminal=1 mode=1 ppolar=no
+New monitor.BT_1243062_VOLT element=load.carga1243062 terminal=1 mode=0
+
+New monitor.BT_1513637_POT element=load.carga1513637 terminal=1 mode=1 ppolar=no
+New monitor.BT_1513637_VOLT element=load.carga1513637 terminal=1 mode=0
+
+New monitor.IP_147438_POT element=load.carga147438 terminal=1 mode=1 ppolar=no
+New monitor.IP_147438_VOLT element=load.carga147438 terminal=1 mode=0
+
+New monitor.IP_147439_POT element=load.carga147439 terminal=1 mode=1 ppolar=no
+New monitor.IP_147439_VOLT element=load.carga147439  terminal=1 mode=0
+
+New monitor.IP_147440_POT element=load.carga147440 terminal=1 mode=1 ppolar=no
+New monitor.IP_147440_VOLT element=load.carga147440 terminal=1 mode=0
+
+New monitor.IP_147441_POT element=load.carga147441 terminal=1 mode=1 ppolar=no
+New monitor.IP_147441_VOLT element=load.carga147441 terminal=1 mode=0
+
+New monitor.IP_147442_POT element=load.carga147442 terminal=1 mode=1 ppolar=no
+New monitor.IP_147442_VOLT element=load.carga147442 terminal=1 mode=0
+
+New monitor.Barra_Onibus_POT element=line.chave2937971 terminal=1 mode=1 ppolar=no
+New monitor.Barra_Onibus_VOLT element=line.chave2937971 terminal=1 mode=0
+
+New monitor.Barra_Onibus_Baixa element=transformer.Tr_On_2937971_1 terminal=2 mode=0

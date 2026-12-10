@@ -1,0 +1,14 @@
+New linecode.472852CF nphases=3 basefreq=60 units=km normamps=39
+~ r1=3.514 x1=0.11 c1=0.0 c0=0.0
+New linecode.2556A83 nphases=3 basefreq=60 units=km normamps=39
+~ r1=3.514 x1=0.11 c1=0.0 c0=0.0
+New linecode.504E8856 nphases=3 basefreq=60 units=km normamps=291
+~ r1=0.247 x1=0.26 c1=0.0 c0=0.0
+New linecode.11D6BD6B nphases=3 basefreq=60 units=km normamps=110
+~ r1=0.506 x1=0.109 c1=0.0 c0=0.0
+New linecode.5682EBF9 nphases=3 basefreq=60 units=km normamps=70
+~ r1=0.991 x1=0.117 c1=0.0 c0=0.0
+New linecode.25449BFF nphases=3 basefreq=60 units=km normamps=152
+~ r1=0.739 x1=0.303 c1=0.0 c0=0.0
+New linecode.37241AF3 nphases=3 basefreq=60 units=km normamps=291
+~ r1=0.247 x1=0.26 c1=0.0 c0=0.0

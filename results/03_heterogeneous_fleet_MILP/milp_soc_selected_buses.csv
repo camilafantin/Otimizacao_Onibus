@@ -1,0 +1,105 @@
+bus,case,t_h,soc
+43,earliest arrival and departure,0.0,0.222
+43,earliest arrival and departure,0.25,0.2949
+43,earliest arrival and departure,0.5,0.3678
+43,earliest arrival and departure,0.75,0.4407
+43,earliest arrival and departure,1.0,0.5136
+43,earliest arrival and departure,1.25,0.5136
+43,earliest arrival and departure,1.5,0.5865
+43,earliest arrival and departure,1.75,0.6084
+43,earliest arrival and departure,2.0,0.6084
+43,earliest arrival and departure,2.25,0.6084
+43,earliest arrival and departure,2.5,0.6813
+43,earliest arrival and departure,2.75,0.6813
+43,earliest arrival and departure,3.0,0.6813
+43,earliest arrival and departure,3.25,0.6813
+43,earliest arrival and departure,3.5,0.7542
+43,earliest arrival and departure,3.75,0.7542
+43,earliest arrival and departure,4.0,0.8271
+43,earliest arrival and departure,4.25,0.9
+43,earliest arrival and departure,4.5,0.9
+111,lowest arrival SoC,0.0,0.155
+111,lowest arrival SoC,0.25,0.2279
+111,lowest arrival SoC,0.5,0.3008
+111,lowest arrival SoC,0.75,0.3737
+111,lowest arrival SoC,1.0,0.4466
+111,lowest arrival SoC,1.25,0.5195
+111,lowest arrival SoC,1.5,0.5195
+111,lowest arrival SoC,1.75,0.5925
+111,lowest arrival SoC,2.0,0.5925
+111,lowest arrival SoC,2.25,0.6654
+111,lowest arrival SoC,2.5,0.7383
+111,lowest arrival SoC,2.75,0.7383
+111,lowest arrival SoC,3.0,0.8089
+111,lowest arrival SoC,3.25,0.8089
+111,lowest arrival SoC,3.5,0.8089
+111,lowest arrival SoC,3.75,0.8089
+111,lowest arrival SoC,4.0,0.8252
+111,lowest arrival SoC,4.25,0.8252
+111,lowest arrival SoC,4.5,0.8467
+111,lowest arrival SoC,4.75,0.9
+111,lowest arrival SoC,5.0,0.9
+64,highest arrival SoC,1.75,0.444
+64,highest arrival SoC,2.0,0.444
+64,highest arrival SoC,2.25,0.444
+64,highest arrival SoC,2.5,0.5169
+64,highest arrival SoC,2.75,0.5898
+64,highest arrival SoC,3.0,0.6627
+64,highest arrival SoC,3.25,0.6627
+64,highest arrival SoC,3.5,0.6627
+64,highest arrival SoC,3.75,0.6627
+64,highest arrival SoC,4.0,0.6813
+64,highest arrival SoC,4.25,0.7542
+64,highest arrival SoC,4.5,0.8271
+64,highest arrival SoC,4.75,0.9
+14,latest arrival,2.0,0.417
+14,latest arrival,2.25,0.4899
+14,latest arrival,2.5,0.4899
+14,latest arrival,2.75,0.5355
+14,latest arrival,3.0,0.5355
+14,latest arrival,3.25,0.6084
+14,latest arrival,3.5,0.6084
+14,latest arrival,3.75,0.6813
+14,latest arrival,4.0,0.7542
+14,latest arrival,4.25,0.8271
+14,latest arrival,4.5,0.9
+119,longest depot window,0.0,0.26
+119,longest depot window,0.25,0.3329
+119,longest depot window,0.5,0.4058
+119,longest depot window,0.75,0.4787
+119,longest depot window,1.0,0.4787
+119,longest depot window,1.25,0.4787
+119,longest depot window,1.5,0.4787
+119,longest depot window,1.75,0.4787
+119,longest depot window,2.0,0.4787
+119,longest depot window,2.25,0.4787
+119,longest depot window,2.5,0.4787
+119,longest depot window,2.75,0.4787
+119,longest depot window,3.0,0.4787
+119,longest depot window,3.25,0.4787
+119,longest depot window,3.5,0.4787
+119,longest depot window,3.75,0.4787
+119,longest depot window,4.0,0.5516
+119,longest depot window,4.25,0.5516
+119,longest depot window,4.5,0.5516
+119,longest depot window,4.75,0.5516
+119,longest depot window,5.0,0.6245
+119,longest depot window,5.25,0.6975
+119,longest depot window,5.5,0.7704
+119,longest depot window,5.75,0.8433
+119,longest depot window,6.0,0.9162
+92,typical bus (median arrival SoC),1.0,0.315
+92,typical bus (median arrival SoC),1.25,0.3879
+92,typical bus (median arrival SoC),1.5,0.4608
+92,typical bus (median arrival SoC),1.75,0.4608
+92,typical bus (median arrival SoC),2.0,0.5337
+92,typical bus (median arrival SoC),2.25,0.5337
+92,typical bus (median arrival SoC),2.5,0.5337
+92,typical bus (median arrival SoC),2.75,0.6066
+92,typical bus (median arrival SoC),3.0,0.6795
+92,typical bus (median arrival SoC),3.25,0.6826
+92,typical bus (median arrival SoC),3.5,0.7555
+92,typical bus (median arrival SoC),3.75,0.8284
+92,typical bus (median arrival SoC),4.0,0.9014
+92,typical bus (median arrival SoC),4.25,0.9014
+92,typical bus (median arrival SoC),4.5,0.9014
